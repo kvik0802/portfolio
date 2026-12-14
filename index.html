@@ -503,6 +503,52 @@
         <div class="stack-row"><span class="stack-chip">SQL</span><span class="stack-chip">Database</span></div>
         <a class="repo" href="https://github.com/kvik0802/Sql-project" target="_blank" rel="noopener">OPEN REPO →</a>
       </div>
+
+      <!-- PROJECTS:START -->
+      <div class="entry" data-cats="featured ml">
+        <div class="entry-meta"><span class="tag status-public">PUBLIC</span><span>Python</span><span>updated 2026-12-09</span></div>
+        <h3>ATOM-ML-Model</h3>
+        <div class="sub">ATOM: lightweight ML system routing tabular, text, image, time series and video to the best small model, one interface.</div>
+        <div class="stack-row">
+          <span class="stack-chip">Python</span>
+        </div>
+        <a class="repo" href="https://github.com/kvik0802/ATOM-ML-Model" target="_blank" rel="noopener">OPEN REPO →</a>
+      </div>
+
+      <div class="entry" data-cats="featured app">
+        <div class="entry-meta"><span class="tag status-public">PUBLIC</span><span>HTML</span><span>updated 2026-11-27</span></div>
+        <h3>particle-manipulator-cv</h3>
+        <div class="sub">HTML · Public repo</div>
+        <div class="stack-row">
+          <span class="stack-chip">HTML</span>
+        </div>
+        <a class="repo" href="https://github.com/kvik0802/particle-manipulator-cv" target="_blank" rel="noopener">OPEN REPO →</a>
+      </div>
+
+      <div class="entry" data-cats="featured app">
+        <div class="entry-meta"><span class="tag status-public">PUBLIC</span><span>updated 2026-09-30</span></div>
+        <h3>swiggy</h3>
+        <div class="sub">Code · Public repo</div>
+        <a class="repo" href="https://github.com/kvik0802/swiggy" target="_blank" rel="noopener">OPEN REPO →</a>
+      </div>
+
+      <div class="entry" data-cats="app">
+        <div class="entry-meta"><span class="tag status-public">PUBLIC</span><span>Python</span><span>updated 2026-09-03</span></div>
+        <h3>tataiplmatchprediction</h3>
+        <div class="sub">Python · Public repo</div>
+        <div class="stack-row">
+          <span class="stack-chip">Python</span>
+        </div>
+        <a class="repo" href="https://github.com/kvik0802/tataiplmatchprediction" target="_blank" rel="noopener">OPEN REPO →</a>
+      </div>
+
+      <div class="entry" data-cats="app">
+        <div class="entry-meta"><span class="tag status-public">PUBLIC</span><span>updated 2026-05-05</span></div>
+        <h3>file-handling-in-python</h3>
+        <div class="sub">file-handling in python</div>
+        <a class="repo" href="https://github.com/kvik0802/file-handling-in-python" target="_blank" rel="noopener">OPEN REPO →</a>
+      </div>
+      <!-- PROJECTS:END -->
     </div>
   </div>
 </section>
@@ -807,7 +853,7 @@ typeLoop();
   entries.forEach(e=>{
     const t=e.querySelector('h3').textContent.trim().toLowerCase();
     const key=Object.keys(cats).find(k=>t.startsWith(k));
-    const c=key?cats[key]:['app'];
+    const c=key?cats[key]:(e.dataset.cats?e.dataset.cats.split(' '):['app']);
     e.dataset.cats=c.join(' ');
     if(c.includes('featured')) e.classList.add('featured');
   });

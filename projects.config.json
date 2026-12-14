@@ -1,0 +1,9 @@
+{
+  "username": "kvik0802",
+  "exclude": ["portfolio", "kvik0802"],
+  "include_forks": false,
+  "include_private": true,
+  "max_repos": 40,
+  "featured_newest": 3,
+  "overrides": {}
+}
