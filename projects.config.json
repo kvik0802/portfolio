@@ -1,6 +1,6 @@
 {
   "username": "kvik0802",
-  "exclude": ["portfolio", "kvik0802"],
+  "exclude": ["portfolio", "kvik0802", "swiggy", "tataiplmatchprediction", "file-handling-in-python"],
   "include_forks": false,
   "include_private": true,
   "max_repos": 40,
